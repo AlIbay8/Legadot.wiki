@@ -1,6 +1,6 @@
 Welcome to the Legadot documentation!
 
-## Introduction
+# Introduction
 Legadot (Legato + Godot) is an adaptive music system built for Godot 4.1 and above. Adaptive music is music that changes in response to the player's actions or in-game events. Legadot is built upon three principles of adaptive music: Vertical Remixing, Horizontal Resequencing, and Interactive Audio.
 
 ### Vertical Remixing
