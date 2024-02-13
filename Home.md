@@ -11,3 +11,5 @@ Horizontal resequencing is an adaptive music technique where the sections of a s
 
 ### Interactive Audio
 Interactive audio is music that plays directly in response to the player's input, not just what is happening on screen. In Legadot, this is done with "queueables" which allow song files, however long they are, to play in sync with the rest of the music. For example, a "pick up collectible" sound effect can be played in sync with the song's quarter notes, eighth notes, measures, etc.
+
+# Installation
