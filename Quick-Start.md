@@ -23,3 +23,8 @@
 2. In the Inspector, select the `<empty>` value of the `Playlist Data` field.
 3. If you already have an existing Legadot Playlist (LdPlaylistData), choose `Load` or `Quick Load` and select your LdPlaylistData's resource file.
 4. If you do not already have an existing Legadot Playlist, choose `New LdPlaylistData` and construct your Playlist through the Inspector.
+
+### Create a Playlist
+* To create an LdPlaylistData resource file, choose `New LdPlaylistData` in the LdStreamPlayer's Inspector and save it as a resource file
+* Or Right-click in your desired directory, choose `+ Create New -> Resource`, and double-click `LdPlaylistData`
+* To populate the Playlist with LdStreams and more, please refer to Constructing a Playlist
